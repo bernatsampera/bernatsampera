@@ -1,21 +1,22 @@
-# Bernat Sampera
+I'm an AI engineer at MAAT, a company that makes software for martial arts gyms. Most of my work is in two areas.
 
-AI engineer. I build AI agents and the shared knowledge that lets people and agents work together inside a real company.
+### AI agents in production
 
-One question runs through my work: what does an agent need to know, and how does it find it?
+The MAAT Admin Agent lets gym owners ask questions and give tasks in plain language. It answers from their own data, and it is live for all MAAT gyms, around 600 ([how we built it](https://samperalabs.com/posts/how-we-built-the-maat-admin-agent)).
 
-| Size | Work | What it does |
-|---|---|---|
-| One project | [gcontext](https://github.com/bleak-ai/gcontext) | A handbook for your coding agent. It is updated after each session, shows what a session read, and scores how well the project is set up for agents. |
-| One company | [MAAT Brain (article)](https://samperalabs.com/posts/building-an-ai-brain-at-maat) | Company knowledge and procedures that people and agents both use. |
+Also at MAAT: schedule import, where a photo of a gym schedule becomes editable classes ([article](https://samperalabs.com/posts/gym-schedule-image-to-classes)).
 
-[show-context](https://github.com/bernatsampera/show-context) and [context-health](https://github.com/bernatsampera/context-health) are parts of gcontext that also run on their own.
+### Shared knowledge for people and agents
 
-At MAAT, among other things:
+An agent needs to know the project or the company before it can do useful work. Most of that knowledge sits in people's heads or in scattered documents, so each new session starts from zero. I work on systems that keep it in one place and up to date, for the team and for the agents:
 
-- Admin Agent: an assistant that answers gym owners' questions from their own data ([how we built it](https://samperalabs.com/posts/how-we-built-the-maat-admin-agent))
-- Schedule import: a photo of a gym schedule becomes editable classes ([article](https://samperalabs.com/posts/gym-schedule-image-to-classes))
+- [gcontext](https://github.com/bleak-ai/gcontext) (open source): a handbook for a code project. After each coding session it adds what the session learned, and the next session starts with it.
+- MAAT Brain: the same idea for a whole company. Knowledge and approved procedures in one place, used by the team and by AI agents. Support staff now resolve tasks that needed a developer before ([article](https://samperalabs.com/posts/building-an-ai-brain-at-maat)).
 
-Earlier: [event-deep-research](https://github.com/bernatsampera/event-deep-research), a multi-agent research agent built with LangGraph.
+### More open source
+
+- [event-deep-research](https://github.com/bernatsampera/event-deep-research): a research agent that turns the life of a historical figure into a timeline (LangGraph)
+- [ralph-template](https://github.com/bernatsampera/ralph-template): run a coding agent on tasks you write in markdown
+- [cmux-chat](https://github.com/bernatsampera/cmux-chat): shows Claude Code and Codex chats rendered above their terminals
 
 Writing: [samperalabs.com](https://samperalabs.com)
